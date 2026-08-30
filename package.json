@@ -1,0 +1,27 @@
+{
+  "name": "api_response-validation",
+  "version": "1.0.0",
+  "description": "Playwright API response validation framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikIBM/API_Response-Validation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NikIBM/API_Response-Validation/issues"
+  },
+  "homepage": "https://github.com/NikIBM/API_Response-Validation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.4.0"
+  }
+}
